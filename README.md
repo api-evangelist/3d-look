@@ -1,4 +1,4 @@
-# 3D Look
+# 3DLOOK
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -68,9 +68,9 @@
 
 **Areas:** Company · Body Measurement · Computer Vision · Artificial Intelligence · Apparel · Fashion Technology · Health and Fitness · Sizing · 3D Body Scanning · SDK
 
-## 3D Look on APIs.io
+## 3DLOOK on APIs.io
 
-Everything profiled for 3D Look is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/3d-look/](https://apis.io/providers/3d-look/)** — or go straight to one of the APIs or properties below.
+Everything profiled for 3DLOOK is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/3d-look/](https://apis.io/providers/3d-look/)** — or go straight to one of the APIs or properties below.
 
 ### APIs (2)
 
@@ -87,18 +87,30 @@ Model Context Protocol servers that expose the API to agents.
 
 - [3d-look](https://apis.io/servers/3d-look/3d-look/)
 
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [3DLOOK Agentic Access](https://apis.io/agentic-access/3d-look/3d-look-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [3DLOOK API Rules](https://apis.io/rules/3d-look/3d-look-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [3D Look Authentication](https://apis.io/security/3d-look/3d-look-authentication/)
-- [3D Look Domain Security](https://apis.io/security/3d-look/3d-look-domain-security/)
+- [3DLOOK Authentication](https://apis.io/security/3d-look/3d-look-authentication/)
+- [3DLOOK Domain Security](https://apis.io/security/3d-look/3d-look-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [3D Look Plans Pricing](https://apis.io/plans/3d-look/3d-look-plans-pricing/)
+- [3DLOOK Plans Pricing](https://apis.io/plans/3d-look/3d-look-plans-pricing/)
 
 ## Where to find this API
 
@@ -115,7 +127,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 28.3** — thin · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 28.3** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -155,6 +167,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 10.3** — Health
 
@@ -164,7 +177,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for 3D Look: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for 3DLOOK: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
