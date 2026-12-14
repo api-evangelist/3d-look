@@ -72,10 +72,11 @@
 
 Everything profiled for 3DLOOK is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/3d-look/](https://apis.io/providers/3d-look/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (3)
 
-- [SAIA Perfect Fit / Mobile Tailor (MTM) API](https://apis.io/apis/3d-look/saia-perfect-fit-mobile-tailor-mtm-api/) — REST API to create a person, upload front and side photos, and asynchronously retrieve 80+ calculated body measurements for made-to-measure apparel,…
 - [FitXpress API](https://apis.io/apis/3d-look/fitxpress-api/) — REST API for body composition and health/fitness insights - body measurements, weight prediction, BMI/body-fat/BMR, 3D model prediction, and 2D/3D…
+- [3DLOOK Persons API](https://apis.io/apis/3d-look/3d-look-persons-api/) — The Persons API from 3DLOOK, for persons.
+- [3DLOOK Rest Auth API](https://apis.io/apis/3d-look/3d-look-rest-auth-api/) — The rest-auth API from 3DLOOK, for rest-auth.
 
 ### Published properties
 
