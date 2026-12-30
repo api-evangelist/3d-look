@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-3DLOOK is an AI-powered body measurement and mobile body-scanning company whose computer-vision technology extracts 80+ accurate body measurements and 3D body models from just two smartphone photos. It offers two developer products: SAIA Perfect Fit / Mobile Tailor (a made-to-measure and size-recommendation API for apparel, uniforms, and on-demand manufacturing) and FitXpress (a body-composition and health/fitness insights API delivering weight prediction, BMI, body-fat, BMR, and 2D/3D body-progress visualization). Both expose REST APIs with API-key authentication, a JavaScript SDK, native iOS and Android capture SDKs, and embeddable photo-capture and measurement widgets.
+3DLOOK is an AI-powered body measurement and mobile body-scanning company whose computer-vision technology extracts 80+ accurate body measurements and 3D body models from just two smartphone photos. It offers two developer products: Perfect Fit / Mobile Tailor (a made-to-measure and size-recommendation API for apparel, uniforms, and on-demand manufacturing) and FitXpress (a body-composition and health/fitness insights API delivering weight prediction, BMI, body-fat, BMR, and 2D/3D body-progress visualization). Both expose REST APIs with API-key authentication, a JavaScript SDK, native iOS and Android capture SDKs, and embeddable photo-capture and measurement widgets.
 
 **Areas:** Company · Body Measurement · Computer Vision · Artificial Intelligence · Apparel · Fashion Technology · Health and Fitness · Sizing · 3D Body Scanning · SDK
 
@@ -94,6 +94,24 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [3DLOOK Agentic Access](https://apis.io/agentic-access/3d-look/3d-look-agentic-access/)
 
+#### JSON Schema (7)
+
+The data models the API reads and writes.
+
+- [CustomPasswordReset](https://apis.io/schemas/3d-look/3d-look-custom-password-reset/)
+- [Login](https://apis.io/schemas/3d-look/3d-look-login/)
+- [PasswordResetConfirm](https://apis.io/schemas/3d-look/3d-look-password-reset-confirm/)
+- [Register](https://apis.io/schemas/3d-look/3d-look-register/)
+- [TokenObtainPair](https://apis.io/schemas/3d-look/3d-look-token-obtain-pair/)
+- [TokenRefresh](https://apis.io/schemas/3d-look/3d-look-token-refresh/)
+- [Widget](https://apis.io/schemas/3d-look/3d-look-widget/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [3D Look Context](https://apis.io/jsonld/3d-look/3d-look-context/)
+
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
@@ -119,7 +137,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://3dlook.ai/)
 - [Documentation](https://saia.3dlook.me/docs/)
-- [API reference](https://saia.3dlook.me/docs/perfectfit.html)
 - [Pricing](https://3dlook.ai/pricing/)
 - [Support](https://3dlook.ai/contact-us/)
 - [Terms of service](https://3dlook.ai/terms-and-policies/)
