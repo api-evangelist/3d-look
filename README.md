@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-3DLOOK is an AI-powered body measurement and mobile body-scanning company whose computer-vision technology extracts 80+ accurate body measurements and 3D body models from just two smartphone photos. It offers two developer products: Perfect Fit / Mobile Tailor (a made-to-measure and size-recommendation API for apparel, uniforms, and on-demand manufacturing) and FitXpress (a body-composition and health/fitness insights API delivering weight prediction, BMI, body-fat, BMR, and 2D/3D body-progress visualization). Both expose REST APIs with API-key authentication, a JavaScript SDK, native iOS and Android capture SDKs, and embeddable photo-capture and measurement widgets.
+3DLOOK builds AI‑first mobile body‑scanning technology that converts two guided smartphone photos into precise body measurements, composition estimates, and detailed 3D body models. These data power health, fitness, insurance, apparel, and wearable applications via a robust API and SDKs, enabling businesses to integrate automated sizing, wellness tracking, and virtual try‑on experiences.
 
 **Areas:** Company · Body Measurement · Computer Vision · Artificial Intelligence · Apparel · Fashion Technology · Health and Fitness · Sizing · 3D Body Scanning · SDK
 
@@ -72,11 +72,13 @@
 
 Everything profiled for 3DLOOK is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/3d-look/](https://apis.io/providers/3d-look/)** — or go straight to one of the APIs or properties below.
 
-### APIs (3)
+### APIs (5)
 
 - [FitXpress API](https://apis.io/apis/3d-look/fitxpress-api/) — REST API for body composition and health/fitness insights - body measurements, weight prediction, BMI/body-fat/BMR, 3D model prediction, and 2D/3D…
+- [Mobile Tailor API](https://apis.io/apis/3d-look/mobile-tailor-api/) — REST API for collecting body measurements for apparel and uniforms. A person record with two smartphone photos, gender, height and weight returns 80+ body…
 - [3DLOOK Persons API](https://apis.io/apis/3d-look/3d-look-persons-api/) — The Persons API from 3DLOOK, for persons.
 - [3DLOOK Rest Auth API](https://apis.io/apis/3d-look/3d-look-rest-auth-api/) — The rest-auth API from 3DLOOK, for rest-auth.
+- [Wrist Measurement API](https://apis.io/apis/3d-look/wrist-measurement-api/) — Wrist Measurement is an API for businesses that sell watches, jewelry and wearables. It turns two guided smartphone photos into a wrist measurement in…
 
 ### Published properties
 
@@ -145,23 +147,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 28.3** — thin · rubric 0.30.0 · scored 2026-12-05
+**Kin Score 52.1** — developing · rubric 0.46.0 · scored 2026-12-31
 
 | Facet | Score |
 |---|---|
-| Discoverability | 73.2 |
-| Contract quality | 0.0 |
-| Contract governance | 0.0 |
+| Discoverability | 64.3 |
+| Contract quality | 57.8 |
+| Contract governance | 79.1 |
 | Operational transparency | 4.8 |
-| Developer ergonomics | 47.6 |
+| Developer ergonomics | 52.8 |
 | Access clarity | 55.3 |
 
-**Agent readiness 5.3** — agent-aware
+**Agent readiness 25.0** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
-| Spec Presence | — |
-| Agentic Access | — |
+| Spec Presence | yes |
+| Agentic Access | unknown |
 | Reversibility Documented | — |
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
@@ -170,7 +172,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | — |
+| Agent Skills | documented (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
@@ -180,14 +182,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | na |
+| Operation Distinctiveness | — |
 | MCP Tool Quality | na |
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+| Billing Self Service API | na |
+| Account Automation | na |
 
-**Regulatory alignment 10.3** — Health
+**Regulatory alignment 13.4** — Health
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/3d-look/](https://apis.io/providers/3d-look/).
 
